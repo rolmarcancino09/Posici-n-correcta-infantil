@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Posición Correcta — Recurso para Genially</title>
+  <style>
+    :root{--bg:#f7fbff;--card:#ffffff;--accent:#2563eb;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0;background:linear-gradient(180deg,#f0f8ff 0%,var(--bg) 100%);color:#0f172a}
+    .wrap{max-width:980px;margin:28px auto;padding:18px}
+    header{display:flex;align-items:center;gap:16px}
+    .logo{width:68px;height:68px;border-radius:14px;background:linear-gradient(135deg,#60a5fa,#7dd3fc);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:22px}
+    h1{margin:0;font-size:20px}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+    .stage{margin-top:18px;background:var(--card);border-radius:14px;box-shadow:0 6px 22px rgba(15,23,42,0.06);overflow:hidden}
+    .slides{position:relative;height:560px}
+    .slide{position:absolute;inset:0;padding:34px;display:none}
+    .slide.active{display:block}
+    .controls{display:flex;gap:8px;align-items:center;padding:14px 20px;border-top:1px solid #eef2ff;background:linear-gradient(180deg,rgba(255,255,255,0.6),rgba(255,255,255,0.9))}
+    .btn{background:var(--accent);color:white;border:none;padding:10px 14px;border-radius:10px;font-weight:600;cursor:pointer}
+    .ghost{background:transparent;border:1px solid #e6eefc;color:var(--accent)}
+    .small{font-size:13px;padding:8px 10px}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:20px;align-items:start}
+    .card{background:#fff;border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(16,24,40,0.04)}
+    .exnum{font-size:28px;font-weight:700;letter-spacing:1px}
+    .excols{display:flex;gap:8px;color:var(--muted);margin-top:10px}
+    .cols{display:flex;gap:8px}
+    .col{padding:8px 10px;border-radius:8px;background:#f8fafc;border:1px dashed #e6eefc;text-align:center;min-width:52px}
+    .options{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+    .opt{padding:12px;border-radius:10px;border:1px solid #e6eefc;background:#fff;cursor:pointer}
+    .opt.correct{border-color:#34d399;background:#ecfdf5}
+    .opt.wrong{border-color:#fda4af;background:#fff1f2}
+    .tips{font-size:14px;color:var(--muted);margin-top:12px}
+    .score{font-weight:700;color:var(--accent)}
+    footer.note{margin-top:14px;color:var(--muted);font-size:13px}
+    /* responsive */
+    @media (max-width:900px){.grid{grid-template-columns:1fr;}.slides{height:680px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">PC</div>
+      <div>
+        <h1>Posición Correcta</h1>
+        <p class="lead">Cuestionario gamificado sobre valor posicional y comparación de números — Unidad I</p>
+      </div>
+    </header>
+
+    <div class="stage">
+      <div class="slides">
+
+        <!-- Slide 1: Portada -->
+        <section class="slide active" id="s-0">
+          <div class="grid">
+            <div>
+              <div class="card">
+                <h2>¡Bienvenido(a) al juego!</h2>
+                <p class="tips">Aprenderás a identificar el valor posicional en números naturales y decimales, y a compararlos. Haz clic en <strong>Comenzar</strong> cuando estés listo.</p>
+                <div style="margin-top:18px;display:flex;gap:12px;align-items:center">
+                  <button class="btn" onclick="go(1)">Comenzar</button>
+                  <button class="btn ghost small" onclick="openLink('#game')">Ir al juego (enlace)</button>
+                </div>
+                <hr style="margin:18px 0;border:none;border-top:1px dashed #eef2ff" />
+                <p class="tips">Sugerencia: abre la actividad de Moodle en otra pestaña y vuelve para descargar la evidencia al terminar.</p>
+              </div>
+            </div>
+            <aside>
+              <div class="card">
+                <h3>Propósito</h3>
+                <p class="tips">Identificar valor posicional y comparar números usando un cuestionario interactivo.</p>
+                <p class="tips"><strong>Tiempo estimado:</strong> 15–25 minutos</p>
+                <p class="tips"><strong>Valor:</strong> 5% de la calificación</p>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <!-- Slide 2: Explicación -->
+        <section class="slide" id="s-1">
+          <div style="padding:6px 34px;display:flex;gap:20px;align-items:flex-start;flex-direction:column;height:100%">
+            <div class="card" style="width:100%">
+              <h2>¿Qué es el valor posicional?</h2>
+              <p class="tips">Cada cifra en un número tiene un valor distinto según dónde se encuentra: unidades, decenas, centenas, décimos, centésimos, etc. Por ejemplo:</p>
+              <div style="margin-top:12px;display:flex;gap:14px;align-items:center">
+                <div style="flex:1">
+                  <div class="exnum">3,745</div>
+                  <div class="excols">
+                    <div class="cols">
+                      <div class="col">M</div>
+                      <div class="col">C</div>
+                      <div class="col">D</div>
+                      <div class="col">U</div>
+                    </div>
+                    <div style="color:var(--muted)">Ejemplo: el <strong>7</strong> está en <strong>centenas</strong> → <span class="score">700</span></div>
+                  </div>
+                </div>
+                <div style="width:300px">
+                  <div class="card" style="padding:12px">
+                    <strong>Tip rápido:</strong>
+                    <p class="tips">En decimales, comparamos empezando por los <em>décimos</em> (primera cifra después del punto).</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-top:auto;display:flex;gap:12px">
+              <button class="btn" onclick="go(2)">Ver ejemplos</button>
+              <button class="btn ghost small" onclick="openLink('#instructions')">Ver instrucciones</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Slide 3: Ejemplos interactivos -->
+        <section class="slide" id="s-2">
+          <div style="display:flex;gap:18px;padding:20px;flex-direction:column;height:100%">
+            <div class="card">
+              <h2>Ejemplo interactivo 1</h2>
+              <p class="tips">¿Qué valor tiene el 4 en el número <strong>5,742</strong>?</p>
+              <div class="options" id="opts1">
+                <div class="opt" onclick="check(this,false)">4</div>
+                <div class="opt" onclick="check(this,false)">40</div>
+                <div class="opt" onclick="check(this,true)">400</div>
+                <div class="opt" onclick="check(this,false)">4,000</div>
+              </div>
+              <div id="fb1" class="tips" style="margin-top:12px"></div>
+            </div>
+
+            <div class="card">
+              <h2>Ejemplo interactivo 2</h2>
+              <p class="tips">¿Cuál número es mayor?</p>
+              <div class="options" id="opts2">
+                <div class="opt" onclick="chooseComp(this,'0.75')">0.75</div>
+                <div class="opt" onclick="chooseComp(this,'0.705')">0.705</div>
+              </div>
+              <div id="fb2" class="tips" style="margin-top:12px"></div>
+            </div>
+
+            <div style="margin-top:auto;display:flex;gap:10px;justify-content:flex-end">
+              <button class="btn ghost small" onclick="resetExamples()">Reiniciar ejemplos</button>
+              <button class="btn" onclick="go(3)">Ir a instrucciones</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Slide 4: Instrucciones -->
+        <section class="slide" id="s-3">
+          <div style="padding:28px;display:flex;gap:18px;flex-direction:column;height:100%">
+            <div class="card">
+              <h2>Instrucciones para el juego</h2>
+              <ol class="tips">
+                <li>Ingresa a la plataforma del curso (Moodle) y localiza la actividad <strong>"Actividad 2 – Cuestionario Gamificado: Posición Correcta"</strong>.</li>
+                <li>Haz clic en el enlace del juego interactivo (Kahoot, Quizizz o Wordwall).</li>
+                <li>Lee cada pregunta sobre valor posicional y comparación de números.</li>
+                <li>Responde a tu ritmo tratando de obtener la mayor puntuación posible.</li>
+                <li>Al finalizar, captura o guarda tu resultado (pantallazo o reporte final).</li>
+                <li>Súbelo al espacio de entrega indicado en Moodle.</li>
+              </ol>
+              <p class="tips" style="margin-top:12px">Si quieres, coloca aquí el enlace directo al cuestionario y el enlace al espacio de entrega. (Reemplaza los placeholders abajo.)</p>
+              <div style="display:flex;gap:8px;margin-top:12px">
+                <input id="inputGame" placeholder="Pegue aquí el enlace del juego (Kahoot/Quizizz)" style="flex:1;padding:10px;border-radius:8px;border:1px solid #eef2ff" />
+                <button class="btn small" onclick="saveLinks()">Guardar</button>
+              </div>
+              <div style="margin-top:10px;color:var(--muted);font-size:13px">Enlace guardado: <span id="showGame">(ninguno)</span></div>
+            </div>
+
+            <div style="margin-top:auto;display:flex;gap:10px;justify-content:flex-end">
+              <button class="btn ghost small" onclick="go(1)">Regresar</button>
+              <button class="btn" onclick="openLink('#game')">Abrir juego (placeholder)</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Slide 5: Evidencia y entrega -->
+        <section class="slide" id="s-4">
+          <div style="padding:28px;display:flex;flex-direction:column;gap:14px;height:100%">
+            <div class="card">
+              <h2>Evidencia y entrega</h2>
+              <p class="tips">Para acreditar la actividad debes subir:</p>
+              <ul class="tips">
+                <li>Captura de pantalla del resultado (puntaje o nivel alcanzado).</li>
+                <li>Comentario reflexivo (2–3 líneas): ¿Qué aprendiste? ¿Qué te resultó fácil o difícil?</li>
+              </ul>
+              <p class="tips">Sube los archivos en <strong>Actividad 2 – Cuestionario Gamificado</strong> dentro de Moodle.</p>
+            </div>
+            <div style="display:flex;gap:10px;justify-content:flex-end;margin-top:auto">
+              <button class="btn ghost small" onclick="go(3)">Volver a instrucciones</button>
+              <button class="btn" onclick="finalScreen()">Terminé — Capturar evidencia</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Slide 6: Evaluación y cierre -->
+        <section class="slide" id="s-5">
+          <div style="padding:28px;display:flex;flex-direction:column;gap:12px;height:100%">
+            <div class="card">
+              <h2>Evaluación</h2>
+              <p class="tips">Se considerará:</p>
+              <ul class="tips">
+                <li>Participación activa en el juego.</li>
+                <li>Comprensión del valor posicional y comparación.</li>
+                <li>Evidencia entregada correctamente.</li>
+              </ul>
+              <p style="margin-top:12px"><strong>Valor:</strong> 5% de la calificación total.</p>
+            </div>
+            <div style="margin-top:auto;display:flex;gap:12px;justify-content:flex-end">
+              <button class="btn ghost small" onclick="go(0)">Volver al inicio</button>
+              <button class="btn" onclick="downloadHTML()">Descargar HTML</button>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <div class="controls">
+        <div style="flex:1"><span id="pos">Diapositiva 1 de 6</span></div>
+        <div style="display:flex;gap:8px">
+          <button class="btn ghost small" onclick="prev()">Atrás</button>
+          <button class="btn" onclick="next()">Siguiente</button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="note">Nota: Este archivo HTML es una plantilla lista para cargar en Genially o para incrustar en su plataforma. Reemplace los enlaces placeholder por los enlaces reales de su curso (Moodle, Kahoot, Quizizz o Wordwall).</footer>
+  </div>
+
+  <script>
+    // Slide navigation
+    const slides = Array.from(document.querySelectorAll('.slide'));
+    let idx = 0;
+    function show(){
+      slides.forEach((s,i)=> s.classList.toggle('active', i===idx));
+      document.getElementById('pos').textContent = `Diapositiva ${idx+1} de ${slides.length}`;
+    }
+    function go(n){ idx = n; show(); window.scrollTo({top:0,behavior:'smooth'}) }
+    function next(){ idx = Math.min(slides.length-1, idx+1); show(); }
+    function prev(){ idx = Math.max(0, idx-1); show(); }
+
+    // Examples logic
+    function check(el, ok){
+      const parent = el.parentElement; const fb = document.getElementById('fb1');
+      Array.from(parent.children).forEach(x=>x.classList.remove('correct','wrong'));
+      if(ok){ el.classList.add('correct'); fb.textContent = '¡Correcto! El 4 está en las centenas → 400.' }
+      else{ el.classList.add('wrong'); fb.textContent = 'Intenta de nuevo: observa la posición del 4.' }
+    }
+    function chooseComp(el,val){
+      const fb = document.getElementById('fb2');
+      Array.from(el.parentElement.children).forEach(x=>x.classList.remove('correct','wrong'));
+      el.classList.add('correct');
+      fb.textContent = `${val} es mayor que ${val==='0.75'?'0.705':'0.75'}? En este caso, 0.75 es mayor.`
+    }
+    function resetExamples(){
+      document.querySelectorAll('.opt').forEach(x=>x.classList.remove('correct','wrong'));
+      document.getElementById('fb1').textContent = '';
+      document.getElementById('fb2').textContent = '';
+    }
+
+    // Save links locally (for teacher to paste real URLs)
+    function saveLinks(){
+      const v = document.getElementById('inputGame').value.trim();
+      if(!v) return alert('Ingresa un enlace primero.');
+      localStorage.setItem('pc_game', v);
+      document.getElementById('showGame').textContent = v;
+    }
+    function openLink(anchor){
+      const stored = localStorage.getItem('pc_game');
+      if(anchor==='#game' && stored){ window.open(stored,'_blank'); return; }
+      if(anchor==='#game' && !stored){ alert('No hay enlace guardado. Ve a Instrucciones y pega el enlace del juego.'); return; }
+      // fallback: open a placeholder
+      window.open('https://example.com','_blank');
+    }
+
+    // Final screen simulation
+    function finalScreen(){
+      alert('Recuerda tomar una captura de pantalla de tu resultado y subirla a Moodle en la actividad correspondiente.');
+    }
+
+    // Simple download function to get this HTML as a file
+    function downloadHTML(){
+      const html = document.documentElement.outerHTML;
+      const blob = new Blob([html],{type:'text/html'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a'); a.href = url; a.download = 'Posicion_Correcta_Genially.html'; document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
+    }
+
+    // init
+    show();
+    // show saved link if any
+    const saved = localStorage.getItem('pc_game'); if(saved) document.getElementById('showGame').textContent = saved;
+  </script>
+</body>
+</html>
